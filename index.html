@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Voice AI | AI-Powered Social Media Experience</title>
+    <meta name="description" content="Revolutionary AI-powered app that reads Twitter posts aloud with natural voice. Hands-free social media consumption.">
+    <meta name="keywords" content="AI, Twitter, Voice, Social Media, Accessibility, Innovation">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Twitter Voice AI - Listen to Twitter Posts">
+    <meta property="og:description" content="AI-powered voice narration for Twitter posts">
+    <meta property="og:image" content="assets/images/og-image.png">
+    <meta property="og:url" content="https://twitter-voice-ai.com">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo-loader">
+                <i class="fas fa-robot"></i>
+                <span>Twitter Voice AI</span>
+            </div>
+            <div class="loading-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-robot"></i>
+                <span>Twitter<span class="gradient-text">VoiceAI</span></span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="demo.html" class="nav-link">Live Demo</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="demo.html" class="btn-primary">
+                    <i class="fas fa-play-circle"></i>
+                    Try Demo
+                </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <div class="badge">
+                    <span class="badge-text">AI-POWERED</span>
+                    <div class="badge-glow"></div>
+                </div>
+                
+                <h1 class="hero-title">
+                    Listen to <span class="gradient-text">Twitter</span> with
+                    <span class="typing-text"></span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Revolutionary AI app that reads Twitter posts aloud with natural voice narration. 
+                    Experience social media hands-free with swipe-based navigation.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="demo.html" class="btn-hero-primary">
+                        <i class="fas fa-rocket"></i>
+                        Launch Interactive Demo
+                    </a>
+                    <a href="#features" class="btn-hero-secondary">
+                        <i class="fas fa-play-circle"></i>
+                        Watch Demo Video
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-count="99">0</div>
+                        <div class="stat-label">Uptime %</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="50">0</div>
+                        <div class="stat-label">Languages</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="1.2">0</div>
+                        <div class="stat-label">M Users</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-preview" data-aos="fade-left" data-aos-duration="1200">
+                <div class="phone-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <!-- Animated demo content -->
+                            <div class="demo-content">
+                                <div class="demo-card active">
+                                    <div class="demo-profile">
+                                        <div class="demo-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="demo-info">
+                                            <div class="demo-name">Twitter Voice AI</div>
+                                            <div class="demo-handle">@voiceai • 2h</div>
+                                        </div>
+                                    </div>
+                                    <div class="demo-text">
+                                        Swipe to listen to Twitter posts with AI voice narration...
+                                    </div>
+                                    <div class="demo-ai">
+                                        <div class="demo-wave">
+                                            <span></span><span></span><span></span>
+                                            <span></span><span></span>
+                                        </div>
+                                        <span class="demo-ai-text">AI Speaking...</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="phone-notch"></div>
+                        <div class="phone-buttons"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">
+                <span class="section-subtitle">Why Choose</span>
+                Revolutionary Features
+            </h2>
+            <p class="section-description">
+                Powered by cutting-edge AI technology for seamless social media consumption
+            </p>
+        </div>
+        
+        <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="feature-icon">
+                    <i class="fas fa-robot"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="feature-title">AI Voice Narration</h3>
+                <p class="feature-description">
+                    Natural-sounding AI voices read Twitter posts aloud in multiple languages and accents.
+                </p>
+                <div class="feature-highlights">
+                    <span><i class="fas fa-check-circle"></i> 50+ Languages</span>
+                    <span><i class="fas fa-check-circle"></i> Natural Tone</span>
+                    <span><i class="fas fa-check-circle"></i> Speed Control</span>
+                </div>
+            </div>
+            
+            <!-- Feature 2 -->
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="feature-icon">
+                    <i class="fas fa-hand-pointer"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="feature-title">Swipe Navigation</h3>
+                <p class="feature-description">
+                    Tinder-style horizontal swiping for effortless post navigation and interaction.
+                </p>
+                <div class="feature-highlights">
+                    <span><i class="fas fa-check-circle"></i> One-handed Use</span>
+                    <span><i class="fas fa-check-circle"></i> Gesture Controls</span>
+                    <span><i class="fas fa-check-circle"></i> Auto-advance</span>
+                </div>
+            </div>
+            
+            <!-- Feature 3 -->
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="feature-icon">
+                    <i class="fas fa-magic"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="feature-title">Smart Interactions</h3>
+                <p class="feature-description">
+                    AI suggests actions and learns your preferences for personalized experience.
+                </p>
+                <div class="feature-highlights">
+                    <span><i class="fas fa-check-circle"></i> Voice Commands</span>
+                    <span><i class="fas fa-check-circle"></i> Smart Replies</span>
+                    <span><i class="fas fa-check-circle"></i> Auto-summary</span>
+                </div>
+            </div>
+            
+            <!-- Feature 4 -->
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="400">
+                <div class="feature-icon">
+                    <i class="fas fa-eye"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="feature-title">Accessibility First</h3>
+                <p class="feature-description">
+                    Designed for everyone with advanced accessibility features and dark/light modes.
+                </p>
+                <div class="feature-highlights">
+                    <span><i class="fas fa-check-circle"></i> Screen Reader</span>
+                    <span><i class="fas fa-check-circle"></i> High Contrast</span>
+                    <span><i class="fas fa-check-circle"></i> Voice Control</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Showcase Section -->
+    <section class="demo-section">
+        <div class="demo-container">
+            <div class="demo-content" data-aos="fade-right">
+                <h2 class="demo-title">Experience the Future of Social Media</h2>
+                <p class="demo-description">
+                    Try our interactive demo to experience hands-free Twitter consumption. 
+                    Swipe through posts, listen to AI narration, and interact with voice commands.
+                </p>
+                
+                <div class="demo-features">
+                    <div class="demo-feature">
+                        <i class="fas fa-microphone"></i>
+                        <div>
+                            <h4>Voice-Activated Controls</h4>
+                            <p>Control everything with your voice</p>
+                        </div>
+                    </div>
+                    <div class="demo-feature">
+                        <i class="fas fa-sync-alt"></i>
+                        <div>
+                            <h4>Real-time Updates</h4>
+                            <p>Live Twitter feed with instant AI reading</p>
+                        </div>
+                    </div>
+                    <div class="demo-feature">
+                        <i class="fas fa-palette"></i>
+                        <div>
+                            <h4>Customizable Themes</h4>
+                            <p>Dark/Light mode with custom colors</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="demo.html" class="btn-demo">
+                    <i class="fas fa-play"></i>
+                    Launch Full Interactive Demo
+                </a>
+            </div>
+            
+            <div class="demo-visual" data-aos="fade-left">
+                <div class="demo-phone">
+                    <div class="demo-phone-inner">
+                        <!-- Animated demo sequence -->
+                        <div class="demo-sequence">
+                            <div class="demo-step active">
+                                <div class="step-indicator">Step 1</div>
+                                <h3>Swipe to Navigate</h3>
+                                <p>Horizontal swiping between posts</p>
+                                <div class="step-animation">
+                                    <i class="fas fa-hand-point-right"></i>
+                                </div>
+                            </div>
+                            <div class="demo-step">
+                                <div class="step-indicator">Step 2</div>
+                                <h3>AI Reads Aloud</h3>
+                                <p>Natural voice narration starts automatically</p>
+                                <div class="step-animation">
+                                    <i class="fas fa-volume-up"></i>
+                                </div>
+                            </div>
+                            <div class="demo-step">
+                                <div class="step-indicator">Step 3</div>
+                                <h3>Voice Interaction</h3>
+                                <p>Respond with voice commands</p>
+                                <div class="step-animation">
+                                    <i class="fas fa-microphone"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">
+                <span class="section-subtitle">Flexible</span>
+                Pricing Plans
+            </h2>
+            <p class="section-description">
+                Choose the perfect plan for your needs. No credit card required for free trial.
+            </p>
+        </div>
+        
+        <div class="pricing-toggle">
+            <span>Monthly</span>
+            <div class="toggle-switch">
+                <input type="checkbox" id="pricingToggle">
+                <label for="pricingToggle"></label>
+            </div>
+            <span>Yearly <span class="discount-badge">Save 20%</span></span>
+        </div>
+        
+        <div class="pricing-grid">
+            <!-- Free Plan -->
+            <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="pricing-header">
+                    <h3 class="plan-name">Free</h3>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">0</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="plan-description">Perfect for trying out basic features</p>
+                </div>
+                
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> 100 posts/day</li>
+                    <li><i class="fas fa-check"></i> Basic AI voices</li>
+                    <li><i class="fas fa-check"></i> 2 languages</li>
+                    <li><i class="fas fa-check"></i> Standard speed</li>
+                    <li><i class="fas fa-times"></i> No voice commands</li>
+                    <li><i class="fas fa-times"></i> No custom voices</li>
+                </ul>
+                
+                <a href="#" class="btn-plan">Get Started Free</a>
+            </div>
+            
+            <!-- Pro Plan -->
+            <div class="pricing-card popular" data-aos="fade-up" data-aos-delay="200">
+                <div class="popular-badge">MOST POPULAR</div>
+                <div class="pricing-header">
+                    <h3 class="plan-name">Pro</h3>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">9</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="plan-description">For power users and professionals</p>
+                </div>
+                
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> Unlimited posts</li>
+                    <li><i class="fas fa-check"></i> Premium AI voices</li>
+                    <li><i class="fas fa-check"></i> 20+ languages</li>
+                    <li><i class="fas fa-check"></i> Adjustable speed</li>
+                    <li><i class="fas fa-check"></i> Voice commands</li>
+                    <li><i class="fas fa-times"></i> Limited custom voices</li>
+                </ul>
+                
+                <a href="#" class="btn-plan popular-btn">Start Free Trial</a>
+            </div>
+            
+            <!-- Enterprise Plan -->
+            <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="pricing-header">
+                    <h3 class="plan-name">Enterprise</h3>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">29</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="plan-description">For teams and organizations</p>
+                </div>
+                
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> Everything in Pro</li>
+                    <li><i class="fas fa-check"></i> Custom AI voices</li>
+                    <li><i class="fas fa-check"></i> All languages</li>
+                    <li><i class="fas fa-check"></i> Advanced analytics</li>
+                    <li><i class="fas fa-check"></i> Team management</li>
+                    <li><i class="fas fa-check"></i> Priority support</li>
+                </ul>
+                
+                <a href="#" class="btn-plan">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container" data-aos="zoom-in">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform Your Twitter Experience?</h2>
+                <p class="cta-description">
+                    Join thousands of users who are already enjoying hands-free social media.
+                    No installation required for the web demo.
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="demo.html" class="btn-cta-primary">
+                        <i class="fas fa-rocket"></i>
+                        Launch Demo Now
+                    </a>
+                    <a href="#contact" class="btn-cta-secondary">
+                        <i class="fas fa-envelope"></i>
+                        Contact for Enterprise
+                    </a>
+                </div>
+            </div>
+            
+            <div class="cta-visual">
+                <div class="floating-elements">
+                    <div class="floating-element el1">
+                        <i class="fas fa-comment"></i>
+                    </div>
+                    <div class="floating-element el2">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="floating-element el3">
+                        <i class="fas fa-retweet"></i>
+                    </div>
+                    <div class="floating-element el4">
+                        <i class="fas fa-share"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-robot"></i>
+                        <span>Twitter<span class="gradient-text">VoiceAI</span></span>
+                    </a>
+                    <p class="footer-description">
+                        AI-powered voice narration for Twitter. Making social media accessible and hands-free.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Product</h4>
+                        <a href="demo.html">Live Demo</a>
+                        <a href="#features">Features</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="#">API</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Resources</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">Help Center</a>
+                        <a href="#">Community</a>
+                        <a href="#">Status</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Security</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2024 Twitter Voice AI. All rights reserved.
+                </p>
+                <div class="footer-actions">
+                    <button class="theme-toggle-small">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a href="#" class="back-to-top">
+                        <i class="fas fa-arrow-up"></i>
+                        Back to top
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Initialize Typed.js
+        new Typed('.typing-text', {
+            strings: ['AI Voice', 'Natural Narration', 'Hands-Free Control', 'Smart Interactions'],
+            typeSpeed: 50,
+            backSpeed: 30,
+            backDelay: 2000,
+            loop: true
+        });
+
+        // Counter animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const counters = document.querySelectorAll('.stat-number');
+            const speed = 200;
+            
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-count');
+                    const count = +counter.innerText;
+                    const increment = target / speed;
+                    
+                    if(count < target) {
+                        counter.innerText = Math.ceil(count + increment);
+                        setTimeout(updateCount, 1);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                
+                updateCount();
+            });
+        });
+    </script>
+</body>
+</html>

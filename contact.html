@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Twitter Voice AI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo-loader">
+                <i class="fas fa-robot"></i>
+                <span>Twitter Voice AI</span>
+            </div>
+            <div class="loading-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-robot"></i>
+                <span>Twitter<span class="gradient-text">VoiceAI</span></span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="demo.html" class="nav-link">Live Demo</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="demo.html" class="btn-primary">
+                    <i class="fas fa-play-circle"></i>
+                    Try Demo
+                </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <div class="badge">
+                    <span class="badge-text">GET IN TOUCH</span>
+                    <div class="badge-glow"></div>
+                </div>
+                
+                <h1 class="hero-title">
+                    Let's <span class="gradient-text">Talk</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Have questions? We're here to help. Contact our team for support, 
+                    sales inquiries, or partnership opportunities.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <section class="contact-methods">
+        <div class="container">
+            <div class="methods-grid">
+                <!-- Email -->
+                <div class="contact-method" data-aos="fade-up" data-aos-delay="100">
+                    <div class="method-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>For general inquiries and support</p>
+                    <a href="mailto:hello@twittervoiceai.com" class="method-link">
+                        hello@twittervoiceai.com
+                    </a>
+                    <div class="method-info">
+                        <span>Response time: 24 hours</span>
+                    </div>
+                </div>
+
+                <!-- Support -->
+                <div class="contact-method" data-aos="fade-up" data-aos-delay="200">
+                    <div class="method-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Support Center</h3>
+                    <p>Technical support and troubleshooting</p>
+                    <a href="mailto:support@twittervoiceai.com" class="method-link">
+                        support@twittervoiceai.com
+                    </a>
+                    <div class="method-info">
+                        <span>Response time: 12 hours</span>
+                    </div>
+                </div>
+
+                <!-- Sales -->
+                <div class="contact-method" data-aos="fade-up" data-aos-delay="300">
+                    <div class="method-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Sales Team</h3>
+                    <p>For pricing and enterprise inquiries</p>
+                    <a href="mailto:sales@twittervoiceai.com" class="method-link">
+                        sales@twittervoiceai.com
+                    </a>
+                    <div class="method-info">
+                        <span>Response time: 4 hours</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container" data-aos="fade-up">
+                <div class="form-header">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+                </div>
+                
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                        <div class="error-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        <div class="error-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="" disabled selected>Select a topic</option>
+                            <option value="support">Technical Support</option>
+                            <option value="sales">Sales Inquiry</option>
+                            <option value="partnership">Partnership</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <div class="error-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Your message..."></textarea>
+                        <div class="error-message"></div>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                        <div class="form-note">
+                            * Required fields
+                        </div>
+                    </div>
+                </form>
+                
+                <div id="formSuccess" class="form-success">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Message Sent Successfully!</h3>
+                    <p>Thank you for contacting us. We'll get back to you within 24 hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Locations -->
+    <section class="office-locations">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">
+                    <span class="section-subtitle">Our</span>
+                    Office Locations
+                </h2>
+                <p class="section-description">
+                    Visit us at our offices around the world
+                </p>
+            </div>
+            
+            <div class="locations-grid">
+                <div class="location-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="location-map">
+                        <div class="map-pin">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+                    <div class="location-info">
+                        <h3>San Francisco, USA</h3>
+                        <p class="location-address">
+                            123 Tech Street<br>
+                            San Francisco, CA 94107<br>
+                            United States
+                        </p>
+                        <div class="location-contact">
+                            <span><i class="fas fa-phone"></i> +1 (555) 123-4567</span>
+                            <span><i class="fas fa-clock"></i> 9 AM - 6 PM PST</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="location-map">
+                        <div class="map-pin">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+                    <div class="location-info">
+                        <h3>London, UK</h3>
+                        <p class="location-address">
+                            456 Innovation Drive<br>
+                            London, EC1A 1BB<br>
+                            United Kingdom
+                        </p>
+                        <div class="location-contact">
+                            <span><i class="fas fa-phone"></i> +44 20 7123 4567</span>
+                            <span><i class="fas fa-clock"></i> 9 AM - 6 PM GMT</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="location-map">
+                        <div class="map-pin">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+                    <div class="location-info">
+                        <h3>Bangalore, India</h3>
+                        <p class="location-address">
+                            789 Startup Road<br>
+                            Bangalore, KA 560001<br>
+                            India
+                        </p>
+                        <div class="location-contact">
+                            <span><i class="fas fa-phone"></i> +91 80 4123 4567</span>
+                            <span><i class="fas fa-clock"></i> 9 AM - 6 PM IST</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="contact-cta">
+        <div class="container" data-aos="zoom-in">
+            <div class="cta-content">
+                <h2>Ready to Get Started?</h2>
+                <p>Try our interactive demo and experience the future of social media.</p>
+                
+                <div class="cta-buttons">
+                    <a href="demo.html" class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Launch Demo
+                    </a>
+                    <a href="pricing.html" class="btn-secondary">
+                        <i class="fas fa-crown"></i>
+                        View Pricing
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-robot"></i>
+                        <span>Twitter<span class="gradient-text">VoiceAI</span></span>
+                    </a>
+                    <p class="footer-description">
+                        AI-powered voice narration for Twitter. Making social media accessible and hands-free.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Product</h4>
+                        <a href="features.html">Features</a>
+                        <a href="demo.html">Demo</a>
+                        <a href="pricing.html">Pricing</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Careers</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2024 Twitter Voice AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init();
+        
+        // Form validation
+        const contactForm = document.getElementById('contactForm');
+        const formSuccess = document.getElementById('formSuccess');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+            
+            // Clear previous errors
+            document.querySelectorAll('.error-message').forEach(el => {
+                el.textContent = '';
+            });
+            
+            document.querySelectorAll('input, select, textarea').forEach(input => {
+                input.classList.remove('error');
+            });
+            
+            // Validate each field
+            const name = document.getElementById('name');
+            if (!name.value.trim()) {
+                showError(name, 'Name is required');
+                isValid = false;
+            }
+            
+            const email = document.getElementById('email');
+            if (!email.value.trim()) {
+                showError(email, 'Email is required');
+                isValid = false;
+            } else if (!isValidEmail(email.value)) {
+                showError(email, 'Please enter a valid email');
+                isValid = false;
+            }
+            
+            const subject = document.getElementById('subject');
+            if (!subject.value) {
+                showError(subject, 'Please select a subject');
+                isValid = false;
+            }
+            
+            const message = document.getElementById('message');
+            if (!message.value.trim()) {
+                showError(message, 'Message is required');
+                isValid = false;
+            } else if (message.value.trim().length < 10) {
+                showError(message, 'Message must be at least 10 characters');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                // Simulate form submission
+                contactForm.style.display = 'none';
+                formSuccess.style.display = 'block';
+                
+                // Reset form after 5 seconds
+                setTimeout(() => {
+                    contactForm.reset();
+                    contactForm.style.display = 'block';
+                    formSuccess.style.display = 'none';
+                }, 5000);
+            }
+        });
+        
+        function showError(input, message) {
+            input.classList.add('error');
+            const errorElement = input.nextElementSibling;
+            errorElement.textContent = message;
+        }
+        
+        function isValidEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "name": "twitter-voice-ai-portfolio",
+  "version": "1.0.0",
+  "description": "Ultra-professional portfolio website for AI Twitter Voice Reader",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=index.html",
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "postcss css/style.css -o dist/css/style.min.css --env production",
+    "build:js": "uglifyjs js/*.js -o dist/js/bundle.min.js",
+    "dev": "npm run start",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "keywords": [
+    "ai",
+    "twitter",
+    "voice",
+    "portfolio",
+    "animation",
+    "ui-ux"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "autoprefixer": "^10.4.0",
+    "live-server": "^1.2.2",
+    "postcss": "^8.4.0",
+    "postcss-cli": "^9.0.0",
+    "postcss-preset-env": "^7.0.0",
+    "uglify-js": "^3.14.0",
+    "gh-pages": "^3.2.3"
+  },
+  "dependencies": {
+    "aos": "^2.3.4",
+    "particles.js": "^2.0.0",
+    "typed.js": "^2.0.12"
+  }
+}
